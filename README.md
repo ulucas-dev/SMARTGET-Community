@@ -38,8 +38,8 @@ will grow step by step, and this repository will reflect that progress.
 
 ## Contact
 
-- Website: [add when published]
-- Partnerships and collaboration: [institutional email]
+- Website: [Não publicado]
+- Partnerships and collaboration: [smartget.ao@gmail.com || ulucas-dev on github]
 
 ## License
 
