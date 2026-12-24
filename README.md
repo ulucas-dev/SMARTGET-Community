@@ -41,9 +41,6 @@ will grow step by step, and this repository will reflect that progress.
 - Website: [Não publicado]
 - Partnerships and collaboration: [smartget.ao@gmail.com || ulucas-dev on github]
 
-## License
-
-[Add after choosing a license]
 
 ---
 
