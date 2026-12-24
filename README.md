@@ -17,17 +17,6 @@ a larger vision.
 This repository is where that vision is shared in public: how the ecosystem
 is organised, how it evolves, and how you can take part in it.
 
-## The ecosystem
-
-| Solution | Domain | What it is |
-|----------|--------|------------|
-| **SHOPING** | Commerce | An open commerce ecosystem, with special attention to informal trade: product discovery, price comparison, shopping lists and rankings. |
-| **ADM** | Business management | A solution for administration, control and organisation of companies, with a collaborative assistant for administrative routines. |
-| **Kazolas** | Opportunities | An ecosystem that brings companies and workers closer through opportunities and professional relationships. |
-
-> Each solution is developed with its own scope. Details are published here
-> as they are ready.
-
 ## What you will find here
 
 - **Documentation**: how each solution is designed and how it evolves.
